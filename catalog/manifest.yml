@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/cassiodeveloper/bambu-status-busybar.git
-    commit_sha: 3f3c88ede1c26bfd4b64d011c7ded4eeb2022e60
+    commit_sha: e4c09f03767a6a442ca37a84c6cd7d07551fe5af
 category: dev-monitoring
 short_description: Bambu Lab print progress, remaining time and alerts. Requires a local companion on your computer.
 description: '@docs/CATALOG.md'
