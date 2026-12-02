@@ -1,6 +1,6 @@
 # Catalog submission preparation
 
-The source repository is [cassiodeveloper/bambu-status-busybar](https://github.com/cassiodeveloper/bambu-status-busybar). The owner confirmed real-print acceptance on December 2, 2026 and authorized catalog submission. `manifest.yml` records a full published source SHA; regenerate it after any later source change intended for submission.
+The source repository is [cassiodeveloper/bambu-status-busybar](https://github.com/cassiodeveloper/bambu-status-busybar). The owner confirmed real-print acceptance on December 2, 2026 and authorized catalog submission. [PR #279](https://github.com/busy-app/busy-apps-catalog/pull/279) is open and changes only `applications/io.github.cassiodeveloper.bambu/manifest.yml`. `manifest.yml` records a full published source SHA; regenerate it after any later source change intended for submission.
 
 1. Choose the public repository under the intended owner's account. The prepared application ID is `io.github.cassiodeveloper.bambu` (31 characters), based on the connected GitHub account. Confirm ownership and the permanent ID before submitting. If changing it, update the runtime manifest, test bundle path, docs, and catalog path, then rebuild/retest.
 2. Push this whole project, including `package-lock.json`, the companion lock file, LICENSE, icons and native screenshots. Exclude node_modules, dist, local configuration, logs and encrypted secrets. The app is in the repository root.

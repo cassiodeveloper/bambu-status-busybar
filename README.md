@@ -171,7 +171,7 @@ The companion checks the configured printer certificate fingerprint before authe
 
 [Build, test and package the app](docs/DEVELOPMENT.md) · [Validation record](VALIDATION.md) · [Catalog submission steps](catalog/SUBMISSION.md) · [Catalog listing text](docs/CATALOG.md)
 
-Source code and documentation are hosted at [cassiodeveloper/bambu-status-busybar](https://github.com/cassiodeveloper/bambu-status-busybar). The owner has validated real-print monitoring, and the project is being submitted to the BUSY catalog for checks and moderator review. The catalog manifest pins a full public source commit. The companion dependency is disclosed in the listing; catalog approval is not claimed.
+Source code and documentation are hosted at [cassiodeveloper/bambu-status-busybar](https://github.com/cassiodeveloper/bambu-status-busybar). The owner has validated real-print monitoring. [Catalog submission PR #279](https://github.com/busy-app/busy-apps-catalog/pull/279) is open for checks and moderator review. The catalog manifest pins a full public source commit. The companion dependency is disclosed in the listing; catalog approval is not claimed.
 
 ## License and attribution
 
