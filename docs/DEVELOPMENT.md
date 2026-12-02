@@ -18,6 +18,8 @@ node scripts/check-package.mjs
 
 The install runs a small postinstall script that fixes the official CLI 0.6.0 Windows font-map path escaping issue. It only adjusts a local build-tool file; no firmware is changed. The lock file makes dependency installation reproducible.
 
+Vite is pinned to 8.1.6 to address the five Dependabot advisories affecting 8.1.4. The official CLI 0.6.0 also pins Vite 8.1.4 internally, so an npm override makes that dependency use the same patched version as the project. Updating only the direct dependency leaves a vulnerable nested copy. Keep the override until a compatible official CLI release uses a patched Vite version; verify a clean install, build and tests before removing it.
+
 Build outputs:
 
 ```text
