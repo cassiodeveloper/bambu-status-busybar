@@ -22,9 +22,10 @@ On the real BUSY Bar, a Back event through the documented input API returned to 
 - Both front and back displays captured through the actual device screen API. Native PNG files: 72×16 front, 160×80 back.
 - Companion deliberately stopped while the app was open: the bar showed NO BRIDGE / START PC, remained responsive, and accepted Back. Restarting the data-only companion did not reopen the app.
 - No Wi-Fi setting or printer mode was changed. Full loss of the device's Wi-Fi was simulated in the bundled-script test, not induced on hardware.
+- On December 2, 2026, the owner confirmed that a real print completed with the monitor working correctly on the P2S/BUSY Bar setup. This is owner-reported acceptance of real-print monitoring; no additional layer counts, timings or error-injection results are inferred from that report.
 
 ## Remaining release boundaries
 
-Printing, preparation, pause, print errors, cancelled jobs and printer power-cycle/reconnection still need acceptance during real printer activity. State handling and the moving icon are implemented, but those hardware events were not induced. The companion dependency remains; the app does not directly open MQTT connections. macOS/Linux background service installation is not included.
+Real-print monitoring has now been accepted by the owner. Deliberate pause, print-error, cancelled-job and printer power-cycle/reconnection scenarios still need dedicated hardware acceptance; the successful print does not establish those scenarios. The companion dependency remains; the app does not directly open MQTT connections. macOS/Linux background service installation is not included.
 
-The public source repository is `cassiodeveloper/bambu-status-busybar`. The prepared catalog manifest pins a published source commit. Official remote catalog validation and the submission PR remain pending until the owner completes real-print acceptance. Catalog approval is not claimed.
+The public source repository is `cassiodeveloper/bambu-status-busybar`. The catalog manifest pins a published source commit. Following owner acceptance of real-print monitoring, the project is being submitted for official catalog checks and moderator review. Catalog approval is not claimed.
