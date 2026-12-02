@@ -1,0 +1,12 @@
+{
+  "printerHost":"192.168.1.100",
+  "printerSerial":"YOUR_PRINTER_SERIAL",
+  "printerAccessCode":"YOUR_PRINTER_LAN_ACCESS_CODE",
+  "printerFingerprint":"VERIFIED_SHA256_FINGERPRINT_WITHOUT_COLONS",
+  "printerName":"P2S",
+  "bridgeHost":"192.168.1.101",
+  "bridgePort":17844,
+  "bridgeToken":"REPLACE_WITH_RANDOM_TOKEN_AT_LEAST_32_CHARACTERS",
+  "healthPort":17843,
+  "staleSeconds":30
+}

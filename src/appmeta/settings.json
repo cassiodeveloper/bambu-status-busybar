@@ -1,0 +1,9 @@
+{
+  "format_version":1,
+  "version":1,
+  "fields":{
+    "bridge_url":{"type":"string","label":"Companion URL (http://PC-IP:17844)","default":""},
+    "bridge_token":{"type":"string","label":"Companion access token","default":""},
+    "refresh_seconds":{"type":"integer","label":"Refresh seconds","default":2,"min":2,"max":30,"step":1}
+  }
+}
