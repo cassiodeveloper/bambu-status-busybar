@@ -14,8 +14,8 @@ The companion is required throughout monitoring. USB, Bambu Studio and a Bambu C
 ## Install
 
 1. Install the app on BUSY Bar and download the companion source from the repository linked on this page.
-2. On the computer, open the extracted source, enter `companion/` and run `npm ci`.
-3. Follow the repository README to collect the printer details and inspect its certificate. On Windows, run `./Setup-Monitor.ps1`, then `./Start-Monitor.ps1 -SecretsPath ./config.local.enc -Background`.
+2. On the computer, open the extracted source, enter **companion/** and run **npm ci**.
+3. Follow the repository README to collect the printer details and inspect its certificate. On Windows, run **./Setup-Monitor.ps1**, then **./Start-Monitor.ps1 -SecretsPath ./config.local.enc -Background**.
 4. In BUSY Bar's web interface, open **Apps → BambuStatus → Settings**. Copy the **Companion URL** and **Companion access token** printed by setup, save, then launch BambuStatus from Apps.
 
 The URL points to the computer, not the printer. macOS/Linux manual setup and troubleshooting are documented in the repository. No automatic startup or firewall rule is installed.
